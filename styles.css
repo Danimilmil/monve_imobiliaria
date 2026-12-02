@@ -107,3 +107,10 @@ body{background:linear-gradient(180deg,#fbfcfa 0%,#f3f6f2 52%,#fbfcfa 100%)}
  .brand-footer{margin-top:4px;padding-top:22px}.brand-footer>span:first-child{font-size:43px}
 }
 @media(max-width:380px){.announcement{font-size:7px}.footer-links{gap:15px;font-size:12px}}
+
+/* Fix hero: centraliza o conteúdo sem depender do transform (sobrescrito por .reveal) e evita corte do texto */
+.hero .hero-content{top:0;bottom:0;transform:none;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:32px 0 78px;box-sizing:border-box}
+.hero .hero-content.reveal{opacity:0;translate:0 22px;transition:opacity .7s,translate .7s}
+.hero .hero-content.reveal.visible{opacity:1;translate:0 0}
+.hero .hero-content .eyebrow{margin-bottom:23px}
+@media(max-width:700px){.hero .hero-content{padding:28px 0 64px}}
